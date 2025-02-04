@@ -1,3 +1,4 @@
+import utils.session
 import os
 
 from PIL import Image
